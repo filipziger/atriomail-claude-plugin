@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "atriomail": {
+      "type": "http",
+      "url": "https://system.atriomail.com/mcp"
+    }
+  }
+}

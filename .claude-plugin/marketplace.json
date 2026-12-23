@@ -1,0 +1,19 @@
+{
+  "name": "atriomail",
+  "owner": {
+    "name": "Atriomail",
+    "email": "support@atriomail.com"
+  },
+  "metadata": {
+    "description": "Atriomail's plugins for Claude."
+  },
+  "plugins": [
+    {
+      "name": "atriomail",
+      "source": "./plugins/atriomail",
+      "description": "Run your Atriomail email hosting from Claude: set up clients, fix DNS, trace missing email and protect domains against forged email.",
+      "version": "0.1.0",
+      "category": "productivity"
+    }
+  ]
+}
