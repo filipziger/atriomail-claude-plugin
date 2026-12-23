@@ -8,6 +8,7 @@
     "url": "https://atriomail.com"
   },
   "homepage": "https://system.atriomail.com/kb/advanced-features/connect-claude",
+  "repository": "https://github.com/filipziger/atriomail-claude-plugin",
   "keywords": [
     "email",
     "email hosting",

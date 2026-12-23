@@ -25,6 +25,15 @@ billed states its price first.
   cannot connect.
 - Two-step verification set up on that account, as every Atriomail panel account must have.
 
+## Install
+
+In Claude Code:
+
+```
+/plugin marketplace add filipziger/atriomail-claude-plugin
+/plugin install atriomail@atriomail
+```
+
 ## Connect
 
 The first time a skill needs Atriomail, sign in:
