@@ -1,14 +1,14 @@
 ---
 name: trace-missing-email
 description: >
-  This skill should be used when an Atriomail reseller needs to know what happened to an
-  email: "an email didn't arrive", "my client isn't getting mail", "did the message from
-  john@example.com reach info@client.com", "why did this email bounce", "emails are going to
-  spam", "jane stopped receiving mail", or "my client's emails aren't reaching their
-  customers". It reads the mailbox's message log and the mailbox, domain and DNS state, finds
-  the cause, and writes an explanation the user can pass on.
+  Finds out what happened to an email that did not arrive, and why, from the mailbox's message
+  log and the mailbox, domain and DNS state, then writes an explanation to pass on to the
+  client. Use when an Atriomail reseller says "an email didn't arrive", "my client isn't
+  getting mail", "did the message from john@example.com reach info@client.com", "why did this
+  email bounce", "emails are going to spam", "jane stopped receiving mail", or "my client's
+  emails aren't reaching their customers".
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Trace an email that did not arrive

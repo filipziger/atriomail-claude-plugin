@@ -1,13 +1,13 @@
 ---
 name: set-up-client
 description: >
-  This skill should be used when an Atriomail reseller wants to set up a new client from
-  scratch: "set up a new client", "onboard Acme Ltd", "add a customer with a domain and
-  mailboxes", "create email for a new domain", "give jane@client.com a mailbox", or "get a new
-  client's email working". It creates the customer account, the domain, the mailboxes and
-  forwarders, lists the DNS records to add, checks them, and writes a handover note.
+  Sets up a new client from scratch: the customer account, the domain, mailboxes and
+  forwarders, the DNS records to add and a check of them, then a handover note. Use when an
+  Atriomail reseller says "set up a new client", "onboard Acme Ltd", "add a customer with a
+  domain and mailboxes", "create email for a new domain", "give jane@client.com a mailbox", or
+  "get a new client's email working".
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Set up a client

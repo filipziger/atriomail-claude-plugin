@@ -12,7 +12,7 @@
       "name": "atriomail",
       "source": "./plugins/atriomail",
       "description": "Run your Atriomail email hosting from Claude: set up clients, fix DNS, trace missing email and protect domains against forged email.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "productivity"
     }
   ]

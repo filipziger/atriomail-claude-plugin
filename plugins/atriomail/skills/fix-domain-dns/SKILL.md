@@ -1,13 +1,13 @@
 ---
 name: fix-domain-dns
 description: >
-  This skill should be used when an Atriomail reseller asks about DNS for email: "which of my
-  domains have DNS problems", "check the DNS of client.com", "what records do I need to add",
-  "is the MX record right", "why does the panel say DNS is incomplete", or "check a prospect's
-  domain before we move their email". It checks domains against the records they need and
-  lists exactly what to add or change, within the account's DNS check allowance.
+  Finds which of an Atriomail reseller's domains have DNS problems and lists exactly which
+  records to add or change, within the account's DNS check allowance. Use when the reseller
+  asks "which of my domains have DNS problems", "check the DNS of client.com", "what records
+  do I need to add", "is the MX record right", "why does the panel say DNS is incomplete", or
+  "check a prospect's domain before we move their email".
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Find and fix DNS problems
