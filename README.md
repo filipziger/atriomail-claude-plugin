@@ -11,4 +11,7 @@ domains against forged email. See [plugins/atriomail/README.md](plugins/atriomai
 /plugin install atriomail@atriomail
 ```
 
+In the Claude desktop app or claude.ai: open **Customize, Plugins**, choose **Add marketplace**
+and enter `filipziger/atriomail-claude-plugin`.
+
 Then run `/mcp`, choose **atriomail** and sign in with your Atriomail account.

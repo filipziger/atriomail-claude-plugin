@@ -34,6 +34,9 @@ In Claude Code:
 /plugin install atriomail@atriomail
 ```
 
+In the Claude desktop app or claude.ai: open **Customize, Plugins**, choose **Add marketplace**
+and enter `filipziger/atriomail-claude-plugin`.
+
 ## Connect
 
 The first time a skill needs Atriomail, sign in:
