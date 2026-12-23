@@ -26,8 +26,8 @@ It is a paid service, billed monthly.
 5. `check_sender_list`: once the published record names the sender list, it starts
    (`activated`), and from then it is billed.
 
-Its own name: `set_sender_list_name` gives it a name under the domain, such as
-`spf.client.com`, used once that name points at Atriomail's in the domain's DNS.
+Its own name: `set_sender_list_name` gives it a name under the client's own domain, used
+once that name points at Atriomail's in the domain's DNS.
 `clear_sender_list_name` goes back to Atriomail's name.
 
 Stopping: `disable_sender_list` (with the domain in `confirm_name`) ends billing now, with no
@@ -77,6 +77,6 @@ working: it needs the domain in `confirm_name` and a clear yes.
   send it to.
 - **A PDF report now:** `create_protection_report_link` with `period` `last_30_days` or a
   finished month such as `2026-10`. The domain must be monitored. The link works for 15 minutes without signing in, so anyone
-  who has it can download the report: hand it only to the user.
+  who has it can open the report: hand it only to the user.
 - **The user's own alerts:** `get_protection_alerts` and `set_protection_alerts` for the
   weekly summary and the alert when a domain's senders change.

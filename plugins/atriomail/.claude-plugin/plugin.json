@@ -1,6 +1,6 @@
 {
   "name": "atriomail",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Run your Atriomail email hosting from Claude: set up a client from scratch, find and fix DNS problems, trace an email that did not arrive, and protect domains against forged email. Connects to your Atriomail reseller account by signing in.",
   "author": {
     "name": "Atriomail",

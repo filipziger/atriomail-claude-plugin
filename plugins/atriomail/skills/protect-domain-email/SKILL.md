@@ -3,12 +3,12 @@ name: protect-domain-email
 description: >
   Takes a domain from no protection to a strict DMARC policy without losing legitimate mail:
   monitoring, fixing senders, tightening the policy, MTA-STS, the logo in inboxes and monthly
-  client reports. Use when an Atriomail reseller says "set up DMARC", "protect client.com from
-  spoofing", "move DMARC to reject", "which domains are failing email protection", "who is
+  client reports. Use when an Atriomail reseller says "set up DMARC", "protect my client's domain
+  from spoofing", "move DMARC to reject", "which domains are failing email protection", "who is
   sending email as my domain", "fix SPF too many lookups", "set up MTA-STS", "show our logo in
   inboxes", or "send my client a monthly email report".
 metadata:
-  version: "0.1.1"
+  version: "0.1.2"
 ---
 
 # Protect a domain against forged email

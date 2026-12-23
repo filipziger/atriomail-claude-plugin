@@ -4,10 +4,10 @@ description: >
   Sets up a new client from scratch: the customer account, the domain, mailboxes and
   forwarders, the DNS records to add and a check of them, then a handover note. Use when an
   Atriomail reseller says "set up a new client", "onboard Acme Ltd", "add a customer with a
-  domain and mailboxes", "create email for a new domain", "give jane@client.com a mailbox", or
+  domain and mailboxes", "create email for a new domain", "give Jane at my client a mailbox", or
   "get a new client's email working".
 metadata:
-  version: "0.1.1"
+  version: "0.1.2"
 ---
 
 # Set up a client

@@ -3,11 +3,11 @@ name: fix-domain-dns
 description: >
   Finds which of an Atriomail reseller's domains have DNS problems and lists exactly which
   records to add or change, within the account's DNS check allowance. Use when the reseller
-  asks "which of my domains have DNS problems", "check the DNS of client.com", "what records
+  asks "which of my domains have DNS problems", "check the DNS of my client's domain", "what records
   do I need to add", "is the MX record right", "why does the panel say DNS is incomplete", or
   "check a prospect's domain before we move their email".
 metadata:
-  version: "0.1.1"
+  version: "0.1.2"
 ---
 
 # Find and fix DNS problems
