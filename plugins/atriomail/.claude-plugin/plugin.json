@@ -8,8 +8,10 @@
     "url": "https://atriomail.com"
   },
   "homepage": "https://system.atriomail.com/kb/advanced-features/connect-claude",
+  "privacyPolicyUrl": "https://atriomail.com/privacy-policy/",
   "repository": "https://github.com/filipziger/atriomail-claude-plugin",
   "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
   "keywords": [
     "email",
     "email hosting",
